@@ -1,0 +1,9 @@
+# Optional extensions for models not installed in the base Python 3.13 environment
+catboost>=1.2
+torch>=2.5
+transformers>=4.48
+timm>=1.0
+ultralytics>=8.3
+tabpfn>=2.0
+torch-geometric>=2.6
+chronos-forecasting>=1.4
